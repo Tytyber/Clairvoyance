@@ -1,0 +1,17 @@
+SEQ_LEN = 48
+BATCH_SIZE = 32
+EPOCHS = 20
+LR = 1e-4
+
+DEVICE = "cuda"
+
+ASSETS = [
+"BTC-USD",
+"ETH-USD",
+"AAPL",
+"TSLA",
+"SPY",
+"QQQ"
+]
+
+DIFFUSION_STEPS = 1000
